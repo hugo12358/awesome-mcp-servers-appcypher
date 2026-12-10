@@ -152,6 +152,7 @@ See [Helpful Tools & Utilities](#helpful-tools-&-utilities) section for tools to
 > Automated extraction, transformation, and analysis of information from documents to make their content usable by software systems.
 
 - <img src="https://avatars.githubusercontent.com/u/166614754?s=200&v=4" height="14"/> [Adeu](https://github.com/dealfluence/adeu) - Automated DOCX Redlining Engine and "Virtual DOM" for Microsoft Word. Enables agents to read, diff, edit, and negotiate contracts locally or via live COM interop.
+- <img src="https://avatars.githubusercontent.com/u/102306738?s=200&v=4" height="14"/> [KovaTools Studio](https://github.com/hugo12358/kovatools-mcp-server) - Zero-retention document, finance & compliance MCP server (local stdio + hosted HTTP at `https://kovatoolsstudio.com/api/mcp`) for EU VIES VAT & invoice math audits, Japan T-number verification, contract red-flag analysis, CBAM/EUDR checks, WCAG 2.2 audits, and formula-locked structured translation.
 
 
 <br />
